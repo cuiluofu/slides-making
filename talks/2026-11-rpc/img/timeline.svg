@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" font-family="Noto Sans CJK SC, sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0B4A8B"/></marker></defs>
+  <line x1="40" y1="140" x2="630" y2="140" stroke="#0B4A8B" stroke-width="4" marker-end="url(#a)"/>
+  <g fill="#0B4A8B"><circle cx="110" cy="140" r="10"/><circle cx="330" cy="140" r="10"/><circle cx="550" cy="140" r="10"/></g>
+  <g font-size="26" text-anchor="middle" fill="#111">
+    <text x="110" y="110">大型机</text><text x="330" y="110">个人工作站</text><text x="550" y="110">局域网</text></g>
+  <g font-size="20" text-anchor="middle" fill="#555">
+    <text x="110" y="185">一台机器，多人分时</text><text x="330" y="185">人手一台</text><text x="550" y="185">工作站连成网络</text></g>
+  <rect x="680" y="50" width="290" height="180" rx="8" fill="#EAF1FA" stroke="#0B4A8B"/>
+  <g font-size="22" fill="#0B4A8B"><text x="700" y="90" font-weight="bold">单机不好处理的事</text>
+    <text x="700" y="135">· 共享文件与打印</text><text x="700" y="170">· 收发邮件</text><text x="700" y="205">· 多台机器协同计算</text></g>
+</svg>

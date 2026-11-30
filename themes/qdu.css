@@ -1,0 +1,28 @@
+/* @theme qdu */
+@import 'default';
+
+/* 青大蓝为近似值，拿到官方色值后只改这里 */
+:root { --qdu: #0B4A8B; --qdu-light: #2E6FB7; --tint: #EAF1FA; --qdu-red: #C8102E; }
+
+section { position: relative; display: flex; flex-direction: column; justify-content: flex-start;
+  background: #fff; color: #222; font-size: 23px; line-height: 1.65; padding: 105px 70px 40px; }
+section h2 { position: absolute; top: 0; left: 0; right: 0; margin: 0; padding: 16px 70px;
+  font-size: 32px; color: #fff; border: none; background: linear-gradient(90deg, var(--qdu), var(--qdu-light)); }
+section h3 { font-size: 25px; color: #111; margin: .9em 0 .35em; }
+section h3:first-of-type { margin-top: .2em; }
+section h6 { font-size: 13px; color: #999; font-weight: normal; text-align: center; margin: .2em 0; }
+section p { margin: .45em 0; }
+section ul { margin: .2em 0 .4em; }
+section li { margin: .35em 0; }
+section em { font-style: normal; color: var(--qdu); background: var(--tint); padding: 2px 8px; border-radius: 3px; }
+section strong { color: var(--qdu-red); }
+section blockquote { position: relative; margin: .6em 0; padding: .9em 1.2em .9em 2.6em;
+  background: #f4f5f7; border-left: 4px solid #d0d4da; color: var(--qdu); font-size: 20px; line-height: 1.7; }
+section blockquote::before { content: "“"; position: absolute; left: .45em; top: .05em; font-size: 46px; color: #b8bec8; }
+section a { color: var(--qdu); }
+section img { display: block; margin: .6em auto; max-height: 45vh; }
+section pre { font-size: 18px; line-height: 1.5; }
+section::after { font-size: 13px; color: #aaa; }
+
+section.lead { justify-content: center; color: #fff; background: linear-gradient(135deg, var(--qdu), var(--qdu-light)); }
+section.lead h1 { color: #fff; border: none; font-size: 44px; line-height: 1.35; }
