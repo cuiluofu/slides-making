@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" font-family="Helvetica, Arial, sans-serif">
+  <rect width="920" height="230" fill="none"/>
+
+  <text x="118" y="36" font-size="17" fill="#333">leader 端</text>
+  <text x="118" y="58" font-size="15" fill="#666">新 spacer 从这一端加入</text>
+  <path d="M150 66 L150 92" stroke="#333" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <text x="690" y="36" font-size="17" fill="#333">trailer 端</text>
+  <text x="648" y="58" font-size="15" fill="#666">较早获得，保留下来</text>
+
+  <g stroke="#444" stroke-width="1.6">
+    <rect x="120" y="100" width="30" height="48" rx="4" fill="#BDBDBD"/>
+    <rect x="156" y="100" width="92" height="48" rx="4" fill="#E8A33D"/>
+    <rect x="254" y="100" width="30" height="48" rx="4" fill="#BDBDBD"/>
+    <rect x="290" y="100" width="92" height="48" rx="4" fill="#5B9BD5"/>
+    <rect x="388" y="100" width="30" height="48" rx="4" fill="#BDBDBD"/>
+    <rect x="424" y="100" width="92" height="48" rx="4" fill="#70AD47"/>
+    <rect x="522" y="100" width="30" height="48" rx="4" fill="#BDBDBD"/>
+    <rect x="558" y="100" width="92" height="48" rx="4" fill="#C55A5A"/>
+    <rect x="656" y="100" width="30" height="48" rx="4" fill="#BDBDBD"/>
+    <rect x="692" y="100" width="92" height="48" rx="4" fill="#8064A2"/>
+    <rect x="790" y="100" width="30" height="48" rx="4" fill="#BDBDBD"/>
+  </g>
+
+  <g font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">
+    <text x="202" y="130">spacer 5</text>
+    <text x="336" y="130">spacer 4</text>
+    <text x="470" y="130">spacer 3</text>
+    <text x="604" y="130">spacer 2</text>
+    <text x="738" y="130">spacer 1</text>
+  </g>
+
+  <path d="M800 176 L140 176" stroke="#888" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+  <text x="470" y="200" font-size="15" fill="#666" text-anchor="middle">时间</text>
+
+  <text x="470" y="224" font-size="15" fill="#333" text-anchor="middle">灰色 repeat 序列相同；彩色 spacer 各不相同，来自不同入侵者</text>
+</svg>
