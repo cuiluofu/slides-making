@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, sans-serif">
+  <rect width="960" height="360" fill="#ffffff"/>
+  <g font-size="30" font-weight="700" text-anchor="middle">
+    <rect x="30" y="110" width="220" height="120" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+    <text x="140" y="165" fill="#111827">Intent</text>
+    <text x="140" y="205" font-size="20" font-weight="400" fill="#4b5563">我真正想要什么</text>
+    <rect x="370" y="110" width="220" height="120" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+    <text x="480" y="165" fill="#111827">Spec</text>
+    <text x="480" y="205" font-size="20" font-weight="400" fill="#4b5563">能检查的规则</text>
+    <rect x="710" y="110" width="220" height="120" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+    <text x="820" y="165" fill="#111827">Impl</text>
+    <text x="820" y="205" font-size="20" font-weight="400" fill="#4b5563">实际执行的程序</text>
+  </g>
+  <g stroke="#a51c30" stroke-width="3" fill="none">
+    <path d="M250 170 L290 170 M330 170 L370 170"/>
+    <path d="M590 170 L630 170 M670 170 L710 170"/>
+    <path d="M298 150 L322 190 M322 150 L298 190" stroke-width="4"/>
+    <path d="M638 150 L662 190 M662 150 L638 190" stroke-width="4"/>
+  </g>
+  <g font-size="22" fill="#a51c30" text-anchor="middle" font-weight="700">
+    <text x="310" y="80">缺口①</text>
+    <text x="310" y="280">它替你做了决定</text>
+    <text x="650" y="80">缺口②</text>
+    <text x="650" y="280">它定的规则，自己没遵守</text>
+  </g>
+</svg>
