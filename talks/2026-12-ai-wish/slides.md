@@ -27,7 +27,7 @@ paginate: true
 
 ## 今天想说的一句话
 
-![bg right:33%](img/70922ceb-Ford_assembly_line_-_1913.jpg)
+![bg right:33%](img/59b5e006-Tesla_auto_bots.jpg)
 
 ### 原型便宜了，产品依然难
 
@@ -39,7 +39,7 @@ paginate: true
 * _✦ 先现场做一个原型，再看从原型到产品还差什么_
 
 ###### 改写自 Elon Musk 推文（2021-05-03）："Prototypes are easy, production is hard."（[报道](https://benzinga.com/z/20917148)）
-###### 图源：福特高地公园工厂流水线，1913，Wikimedia Commons（公有领域）
+###### 图源：特斯拉弗里蒙特工厂里装配 Model S 的机器人，Wikimedia Commons（Tesla auto bots.jpg）
 
 ---
 
