@@ -37,14 +37,14 @@ paginate: true
 
 ### 原型便宜了，产品依然难
 
-# Prototype is cheap, but the product is hard.
+# Prototypes are easy, production is hard.
 
 - **原型**：第一次把正常路径走通
 - **产品**：在约束和变化之下，一直能用、能改、能说清楚为什么对
 
 * _✦ 先现场做一个原型，再看从原型到产品还差什么_
 
-###### 改写自 Elon Musk 推文（2021-05-03）："Prototypes are easy, production is hard."（[报道](https://benzinga.com/z/20917148)）
+###### 引用自 Elon Musk 推文（2021-05-03）："Prototypes are easy, production is hard."（[报道](https://benzinga.com/z/20917148)）
 
 ---
 
@@ -70,7 +70,6 @@ paginate: true
 ./demo.sh wish
 ```
 
-- 终端里会实时滚动 DeepSeek 的**思考链**
 
 <!-- 讲：切到终端运行。思考链滚动时切回下一页，带大家找愿望里的模糊处。 -->
 
@@ -105,7 +104,7 @@ paginate: true
 
 <!-- _class: lead -->
 
-# ？
+# 完成了吗？
 
 ---
 
@@ -117,7 +116,6 @@ paginate: true
 ./demo.sh think
 ```
 
-- 想展开就在 VS Code 打开 `act1/latest/reasoning.md`，Ctrl+F 搜"算了"
 - 每一个"算了，就这样吧"，都是**本该问我**的地方
 
 * _✦ 模型不笨，它只是替我补齐了我没说出口的决定_
@@ -128,7 +126,7 @@ paginate: true
 
 ## 原型与产品之间
 
-### 两分钟，原型就有了。从原型到产品，还差这些
+### 两分钟，原型就有了。从原型到产品，至少还差这些
 
 | | 原型（刚才两分钟搓的） | 产品（能交给同学用的） |
 |---|---|---|
@@ -146,7 +144,6 @@ paginate: true
 
 ![w:880](img/gap.svg)
 
-###### 图源：作者绘制
 
 * _✦ 每一步都在作决定，没确认过的决定会让结果偏离意图_
 
@@ -205,7 +202,6 @@ paginate: true
 
 ![w:880](img/pipeline.svg)
 
-###### 图源：作者绘制
 
 ---
 
@@ -268,6 +264,8 @@ Knight Capital，2012-08-01
 
 ---
 
+<!-- _class: media -->
+
 ## 原来，这就是软件工程
 
 ### 这件事，六十年前就有人撞上了
@@ -299,9 +297,11 @@ Knight Capital，2012-08-01
 
 * _✦ 正确不只是算法算对，还包括出了意外怎么办、需求变了怎么办_
 
-###### 原文：[阿波罗 11 号 1201/1202 警报（NASA 月面日志）](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html) · [Royce，Managing the Development of Large Software Systems（1970）](https://faculty.washington.edu/hazeline/misc/reserve/royce_waterfall.pdf)
+###### 原文：[阿波罗 11 号 1201/1202 警报（NASA 月面日志）](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html) · [Royce，Managing the Development of Large Software Systems（1970）](https://dl.acm.org/doi/10.5555/41765.41801)
 
 ---
+
+<!-- _class: media -->
 
 ## 原来，这就是软件工程
 
@@ -319,11 +319,10 @@ Knight Capital，2012-08-01
 
 ### 回到开头那句话
 
-- **Prototype is cheap, but the product is hard.**
+- **Prototypes are easy, production is hard.**
 - 原型这一侧，交给许愿
 - 产品这一侧：要什么、不要什么、哪些还没想好，怎么检查，怎么扛住变化，仍然是**程序员的责任**
 
-**谢谢！……还有一个彩蛋**
 
 ---
 
@@ -345,12 +344,14 @@ Unix 管道：上一个程序的输出，就是下一个程序的输入
 
 ---
 
+<!-- _class: media -->
+
 ## 彩蛋：一根用了五十年的管子
 
 ### 彩蛋：1973 年的接口，接上 2026 年的 AI Agent
 
 ```bash
-man tar | codex exec "用三句话告诉我怎么解压 .tar.gz"
+man -P cat gcc | codex exec "请告诉我gcc是做什么的？都有哪些常见的用法？可以作为什么来出现？"
 ```
 
 - 中间需求变了无数次，这根管子还在
@@ -358,37 +359,3 @@ man tar | codex exec "用三句话告诉我怎么解压 .tar.gz"
 * _✦ 好的架构设计的不是一个答案，而是一片能继续生长的空间_
 
 ###### 文档：[Codex 非交互模式（管道输入）](https://developers.openai.com/codex/noninteractive)
-
-<!-- 讲：codex 跑不通就换成 man tar | head -20，照样能讲"管道还在"。 -->
-
-**（真的）谢谢！**
-
----
-
-## 参考资料
-
-### 文中提到的原始资料（不讲，备查）
-
-- 蒋炎岩，《生成式软件工程》2026：[课程主页](https://jyywiki.cn/GSE/2026/) · [第 5 讲](https://jyywiki.cn/GSE/2026/lect5.md)
-- Dijkstra，[The Humble Programmer（EWD340, 1972）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html)
-- Naur & Randell 编，[Software Engineering: NATO 1968 会议报告](https://eprints.ncl.ac.uk/158767)（[PDF](https://www.scrummanager.com/files/nato1968e.pdf)）
-- Royce，[Managing the Development of Large Software Systems（1970）](https://faculty.washington.edu/hazeline/misc/reserve/royce_waterfall.pdf)
-- NASA，[Apollo 11 Program Alarms](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html)
-- NASA，[Mars Climate Orbiter Mishap Investigation Board Phase I Report（1999）](https://discovery.larc.nasa.gov/PDF_FILES/MCO_report_2.pdf)
-- SEC，[Knight Capital 处罚通报新闻稿（2013）](https://www.sec.gov/news/press-release/2013-222)
-- McIlroy，[1964 年备忘录（"garden hose"）](https://www.nokia.com/bell-labs/about/dennis-m-ritchie/mdmpipe.html) · [管道的起源](https://dspinellis.github.io/oral-history-of-unix/frs122/unixhist/tools.htm)
-- OpenAI，[Codex 非交互模式](https://developers.openai.com/codex/noninteractive)
-
----
-
-## 图片来源
-
-### 照片与示意图
-
-- 特斯拉弗里蒙特工厂装配 Model S 的机器人：Wikimedia Commons（Tesla auto bots.jpg）
-- 汤岛天满宫考生挂的绘马：Wikimedia Commons（Yushima tenmangu ema.jpg，作者 Ph0kin）
-- 火星气候探测器艺术图：NASA/JPL/Corby Waste，Wikimedia Commons（公有领域）
-- 阿波罗导航计算机 DSKY：美国国家航空航天博物馆藏，Wikimedia Commons（作者 Tamorlan）
-- 瀑布模型示意：Wikimedia Commons（Waterfall model.svg）
-- Unix 管道示意：Wikimedia Commons（Pipeline.svg，作者 XcepticZP、TuukkaH）
-- Intent/Spec/Impl、数据流、Knight Capital 数字图：作者绘制

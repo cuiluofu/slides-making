@@ -8,11 +8,13 @@ paginate: true
 
 <!-- _class: lead -->
 
+###### 人工智能课程汇报
+
 # From a Wish to Working Software
 
-## 许愿时代的软件工程
+许愿时代的软件工程
 
-曲腾飞 · 人工智能课程汇报 · 2026-12-18
+曲腾飞 · 2026-12-18
 
 ---
 
@@ -25,9 +27,13 @@ paginate: true
 
 ---
 
+<!-- _class: media -->
+
 ## 今天想说的一句话
 
-![bg right:33%](img/59b5e006-Tesla_auto_bots.jpg)
+
+![](img/tesla.jpg)
+特斯拉工厂里装配 Model S 的机器人
 
 ### 原型便宜了，产品依然难
 
@@ -39,7 +45,6 @@ paginate: true
 * _✦ 先现场做一个原型，再看从原型到产品还差什么_
 
 ###### 改写自 Elon Musk 推文（2021-05-03）："Prototypes are easy, production is hard."（[报道](https://benzinga.com/z/20917148)）
-###### 图源：特斯拉弗里蒙特工厂里装配 Model S 的机器人，Wikimedia Commons（Tesla auto bots.jpg）
 
 ---
 
@@ -51,23 +56,23 @@ paginate: true
 
 ---
 
+<!-- _class: media -->
+
 ## 许个愿吧！
+
+![](img/ema.jpg)
+东京汤岛天满宫，考生挂满的绘马
 
 ### 交给 DeepSeek，现场去搓
 
-![bg right:36%](img/1bcfa115-Yushima_tenmangu_ema.jpg)
 
 ```bash
 ./demo.sh wish
 ```
 
 - 终端里会实时滚动 DeepSeek 的**思考链**
-- [打开备份页面](file:///home/franklin/projects/wish-agent/act1/backup/page.html)
 
-###### 图源：东京汤岛天满宫，考生挂满的绘马，Wikimedia Commons（作者 Ph0kin）
-
-<!-- 讲：切到终端运行。思考链滚动时切回下一页，带大家找愿望里的模糊处。
-翻车：3 分钟没结果或报错 → Ctrl+C → ./demo.sh backup，并说明"这是昨晚同一个愿望的存档"。 -->
+<!-- 讲：切到终端运行。思考链滚动时切回下一页，带大家找愿望里的模糊处。 -->
 
 ---
 
@@ -88,16 +93,13 @@ paginate: true
 
 ### 网页像模像样，先看三个地方
 
-![bg right:45%](img/mvp.png)
 
 - 日历、统计、倒计时，全都有
 - 考试日期是从哪来的？
 - 考完的科目还在复习吗？
 - 周五下午的体育课避开了吗？
 
-###### 图源：今晚彩排时 DeepSeek 生成的页面截图
-
-<!-- 讲：浏览器应该已经自动打开了。打不开就在 VS Code 里打开 act1/latest/page.html，或者点前面的备份链接。 -->
+<!-- 讲：浏览器应该已经自动打开了。打不开：xdg-open act1/latest/page.html -->
 
 ---
 
@@ -120,7 +122,7 @@ paginate: true
 
 * _✦ 模型不笨，它只是替我补齐了我没说出口的决定_
 
-<!-- 讲：念两三条黄色高亮的句子。翻车：./demo.sh think act1/backup -->
+<!-- 讲：念两三条黄色高亮的句子，再现场 grep 一下。 -->
 
 ---
 
@@ -164,11 +166,15 @@ paginate: true
 
 ---
 
+<!-- _class: media -->
+
 ## 反面例子：写了规格，没人检查
+
+![](img/mco.jpg)
+火星气候探测器（NASA/JPL 艺术图）
 
 ### 1999 年，NASA 火星气候探测器失联
 
-![bg right:33%](img/498dcafc-Mars_Climate_Orbiter_2.jpg)
 
 - 接口规格写明：推力数据用公制单位**牛·秒**
 - 地面软件交出来的却是英制的**磅·秒**
@@ -177,7 +183,6 @@ paginate: true
 * _✦ 一份写在文档里、却没人去检查的规格，跟没写差不多_
 
 ###### 原始报告：[NASA 火星气候探测器事故调查委员会第一阶段报告（1999）](https://discovery.larc.nasa.gov/PDF_FILES/MCO_report_2.pdf)
-###### 图源：火星气候探测器艺术图，NASA/JPL/Corby Waste，Wikimedia Commons（公有领域）
 
 <!-- 讲：探测器进入火星轨道时高度远低于计划，被大气摧毁。 -->
 
@@ -222,15 +227,6 @@ if pos[k] >= pos[exam[s["course"]]]:
 
 <!-- 讲：上台前先 ./demo.sh page 打开 web/index.html，之后每步只按 F5。 -->
 
----
-
-## 检查器：把规格变成代码
-
-### 检查器标出来的样子（现场演示过可以跳过）
-
-![w:1000](img/check_bad.png)
-
-###### 图源：本项目 render.py 的输出（input_v1 + plan_bad）
 
 ---
 
@@ -249,23 +245,18 @@ if pos[k] >= pos[exam[s["course"]]]:
 
 * _✦ 计划重排是本质复杂性；统计不用手动同步，附带复杂性被架构消掉了_
 
----
-
-## 第三道坎：扛住变化
-
-### 需求一变，旧计划被标红（现场演示过可以跳过）
-
-![w:1000](img/change_red.png)
-
-###### 图源：本项目 render.py 的输出（input_v2 + plan_v1）
 
 ---
+
+<!-- _class: media -->
 
 ## 反面例子：技术债的利息
 
+![](img/knight.svg)
+Knight Capital，2012-08-01
+
 ### 2012 年 8 月 1 日，美国做市商 Knight Capital
 
-![bg right:32%](img/knight.svg)
 
 - 2003 年就停用的旧功能 Power Peg 一直没删；新功能复用了当年开启它的**开关**
 - 上线时 8 台服务器漏更新了 1 台，开关一开，旧代码醒了
@@ -274,7 +265,6 @@ if pos[k] >= pos[exam[s["course"]]]:
 * _✦ 没删的旧代码、复用的开关、没人复核的部署：平时看不见的债，需求一变就要还_
 
 ###### 原始通报：[美国 SEC 新闻稿 2013-222](https://www.sec.gov/news/press-release/2013-222)
-###### 图源：作者绘制，数据来自美国 SEC 2013 年对 Knight Capital 的处罚通报
 
 ---
 
@@ -284,7 +274,7 @@ if pos[k] >= pos[exam[s["course"]]]:
 
 - **1957**：Dijkstra 结婚登记，"程序员"还不被承认是一种职业，他只好填了"理论物理学家"
 - **1960 年代**：想做的事越来越多，进度、成本、质量和维护越来越难控制，这叫**软件危机**
-- **1968**：NATO 会议问：能不能像其他复杂工程一样，有组织、有依据地开发软件？**"软件工程"**这个名字由此而来
+- **1968**：NATO 会议问：能不能像其他复杂工程一样，有组织、有依据地开发软件？"**软件工程**"这个名字由此而来
 
 ###### 原文：[Dijkstra，The Humble Programmer（EWD340，1972 图灵奖演讲）](https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html) · [NATO 1968 软件工程会议报告](https://eprints.ncl.ac.uk/158767)
 
@@ -292,12 +282,16 @@ if pos[k] >= pos[exam[s["course"]]]:
 
 ---
 
+<!-- _class: media -->
+
 ## 原来，这就是软件工程
+
+![](img/dsky.jpg)
+![](img/waterfall.svg)
+上：阿波罗导航计算机 DSKY　下：瀑布模型示意
 
 ### 前人早就知道：原型只是开始
 
-![bg right:32% vertical](img/c390625f-Apollo_Guidance_Computer_%28NASM%29.JPG)
-![bg](img/cae42aa2-Waterfall_model.svg)
 
 - **1969**：阿波罗 11 号登月时报出 1201、1202 警报，系统重启后恢复了关键任务，登月得以继续
 - **1970**：Royce 画出了后来被称为"瀑布模型"的图，紧接着却说照这样推进风险很大，建议 **"do it twice"**：先做一个试验性系统
@@ -306,7 +300,6 @@ if pos[k] >= pos[exam[s["course"]]]:
 * _✦ 正确不只是算法算对，还包括出了意外怎么办、需求变了怎么办_
 
 ###### 原文：[阿波罗 11 号 1201/1202 警报（NASA 月面日志）](https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.1201-pa.html) · [Royce，Managing the Development of Large Software Systems（1970）](https://faculty.washington.edu/hazeline/misc/reserve/royce_waterfall.pdf)
-###### 图源：上为阿波罗导航计算机的显示键盘（DSKY），美国国家航空航天博物馆藏，Wikimedia Commons（作者 Tamorlan）；下为后人整理的瀑布模型示意，Wikimedia Commons（作者 Peter Kemp / Paul Smith）
 
 ---
 
@@ -334,18 +327,21 @@ if pos[k] >= pos[exam[s["course"]]]:
 
 ---
 
+<!-- _class: media -->
+
 ## 彩蛋：一根用了五十年的管子
+
+![](img/unix-pipe.svg)
+Unix 管道：上一个程序的输出，就是下一个程序的输入
 
 ### 1964 年的一个比喻，1973 年的一条规则
 
-![bg right:38%](img/1709281c-Pipeline.svg)
 
 - 1964 年，McIlroy 在备忘录里写：程序应该能像**花园水管**一样接起来
 - 1973 年，管道进入 Unix 第三版
 - 它只定了一条规则：前一个程序的输出，就是后一个程序的输入
 
 ###### 原文：[McIlroy 1964 年备忘录（Dennis Ritchie 的介绍页）](https://www.nokia.com/bell-labs/about/dennis-m-ritchie/mdmpipe.html) · [管道的起源（Unix 口述史）](https://dspinellis.github.io/oral-history-of-unix/frs122/unixhist/tools.htm)
-###### 图源：Unix 管道与标准流示意，Wikimedia Commons（作者 XcepticZP、TuukkaH）
 
 ---
 
@@ -382,3 +378,17 @@ man tar | codex exec "用三句话告诉我怎么解压 .tar.gz"
 - SEC，[Knight Capital 处罚通报新闻稿（2013）](https://www.sec.gov/news/press-release/2013-222)
 - McIlroy，[1964 年备忘录（"garden hose"）](https://www.nokia.com/bell-labs/about/dennis-m-ritchie/mdmpipe.html) · [管道的起源](https://dspinellis.github.io/oral-history-of-unix/frs122/unixhist/tools.htm)
 - OpenAI，[Codex 非交互模式](https://developers.openai.com/codex/noninteractive)
+
+---
+
+## 图片来源
+
+### 照片与示意图
+
+- 特斯拉弗里蒙特工厂装配 Model S 的机器人：Wikimedia Commons（Tesla auto bots.jpg）
+- 汤岛天满宫考生挂的绘马：Wikimedia Commons（Yushima tenmangu ema.jpg，作者 Ph0kin）
+- 火星气候探测器艺术图：NASA/JPL/Corby Waste，Wikimedia Commons（公有领域）
+- 阿波罗导航计算机 DSKY：美国国家航空航天博物馆藏，Wikimedia Commons（作者 Tamorlan）
+- 瀑布模型示意：Wikimedia Commons（Waterfall model.svg）
+- Unix 管道示意：Wikimedia Commons（Pipeline.svg，作者 XcepticZP、TuukkaH）
+- Intent/Spec/Impl、数据流、Knight Capital 数字图：作者绘制

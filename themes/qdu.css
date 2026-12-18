@@ -58,7 +58,7 @@ section.lead p:last-of-type {
 }
 
 /* ---- 配图页（<!-- _class: media -->）：右侧图片卡片 + 图下说明，左侧正文 ---- */
-section.media { display: block; }
+section.media { display: block; align-content: start; }
 section.media > p:has(> img) {
   float: right; width: 38%; margin: 4px 0 16px 44px; padding: 12px 12px 10px;
   background: #fff; border-radius: 12px; box-shadow: 0 6px 22px rgba(15, 42, 74, .16);
@@ -68,9 +68,9 @@ section.media > p:has(> img) img {
   display: block; width: 100%; height: auto; max-height: 380px; object-fit: contain;
   margin: 0 auto 8px; border-radius: 8px; background: #fff;
 }
-section.media > p:has(> img + img) img { max-height: 200px; margin-bottom: 6px; }
-section.media > p:has(> img + img) { display: block; }
+section.media > p:has(> img ~ img) img { max-height: 170px; margin-bottom: 6px; }
+section.media > p:has(> img ~ img) { display: block; }
 section.media ul { overflow: hidden; }
-section.media h6 { position: absolute; left: 70px; right: 46%; bottom: 26px; text-align: left; margin: 0; }
+section.media h6 { position: absolute; left: 70px; right: 70px; bottom: 26px; text-align: left; margin: 0; }
 section.media h6 + h6 { bottom: 8px; }
 section.media pre, section.media blockquote, section.media table { overflow: hidden; }
